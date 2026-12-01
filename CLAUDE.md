@@ -16,3 +16,8 @@ default attribution guidance.
 - Merge pull requests with a merge commit (`merge_method: "merge"`) or a rebase, never squash.
   Commits are authored as Claude, so a squash merge makes GitHub append a Claude co-author
   trailer to the commit on the default branch, which no hook can strip.
+
+## Before saying a step can't be done
+
+Try every tool the session has (other sessions, the owner's PC, a subagent) and quote what each one returned before
+saying a step can't be done. When the owner has handed you a task, do it; never end with "if you want" or "want me to".
